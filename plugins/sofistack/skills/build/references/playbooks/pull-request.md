@@ -1,6 +1,8 @@
 # Pull request
 
-The project's own rules come first. SofiPoint Reader has rules about who writes the description and who may open or merge. sofiaa has `ship-change`.
+Follow the order in [build](../../SKILL.md) for whose rules win. sofiaa has `ship-change`.
+
+**SofiPoint Reader:** once Sofia has agreed to a feature, commit, push its branch and open the pull request against Sofia's own fork without asking again, unless told otherwise. Do it as soon as the local checks pass, so that CI runs while other work goes on. If it has not been tried on the device, say so in the description. Still ask before you merge, flash, force-push, push straight to `develop` or `main`, or send anything to the upstream project.
 
 1. Read the whole diff. Take out anything unrelated, private or left over. Check whether the repo is public.
 2. Run the project's own checks. Remove comments that only repeat the code.

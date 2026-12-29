@@ -9,7 +9,7 @@ description: "Plan, write or review firmware for small devices such as the ESP32
 
 Read the project's own guide first. It wins over this skill.
 
-- **SofiPoint Reader:** follow `AGENTS.md`, which points to the rules and skills in `.agents`. Allocation goes through `heap-discipline`. Finished firmware changes go through `firmware-handoff`. It also says who may commit, push, and open a pull request.
+- **SofiPoint Reader:** follow `AGENTS.md`, which points to the rules and skills in `.agents`. Allocation goes through `heap-discipline`. Finished firmware changes go through `firmware-handoff`. For commits, pushes and pull requests, follow [pull request](../build/references/playbooks/pull-request.md).
 - **A project with a simulator:** keep the rules in plain C++ with nothing specific to the board, so that the simulator runs the same code. Test there first.
 - **Anything else:** find the exact board, chip, RAM, flash and SDK version before you assume any of them.
 

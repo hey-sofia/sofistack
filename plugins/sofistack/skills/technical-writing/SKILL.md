@@ -66,5 +66,5 @@ One document, one mode. Don't mix modes. Split and link instead.
 - Apply [unslop](../unslop/SKILL.md) to every doc this skill touches. That skill owns the slop-pattern catalog: AI vocabulary, filler, hedging, formatting tells.
 - PR descriptions and commit messages are writing too. Every layer except Diátaxis applies to them. A PR body is a briefing that a reviewer can read in under a minute. Do not paste swarm logs, SHA lists, or metric tables. Link them.
 - Text on a screen is not documentation. Use [voice](../voice/SKILL.md) for that.
-- Follow the project's own rules first. Some projects, such as SofiPoint Reader, want the human to write PR descriptions, so give factual notes there instead.
+- Follow the project's own rules first. If a project wants the human to write PR descriptions, give factual notes instead, unless Sofia has asked you to open the PR.
 - Write real paths. Make every count or tree claim true at the commit that lands it, and include the command that regenerates it.

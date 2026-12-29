@@ -11,13 +11,14 @@ Start by restating the goal and the smallest change that meets it. Then pick a p
 ## Whose rules win
 
 1. What Sofia says in this conversation.
-2. The project's own `CLAUDE.md`, `AGENTS.md` and skills. SofiPoint Reader, for example, has its own rules for commits, reviews and pull requests.
-3. Sofia's rules in `~/.claude/rules`.
-4. This plugin.
+2. A rule in `~/.claude/rules` that names this project.
+3. The project's own `CLAUDE.md`, `AGENTS.md` and skills.
+4. Sofia's other rules in `~/.claude/rules`.
+5. This plugin.
 
 ## Ask first
 
-Get a yes in this conversation before you:
+Get a yes in this conversation before you do any of these, unless one of Sofia's own rules in `~/.claude/rules` already gives it:
 
 - merge, release, deploy or publish anything, or push to a branch that publishes
 - flash or restart a device
@@ -26,7 +27,7 @@ Get a yes in this conversation before you:
 - send a message or post a comment as Sofia
 - spend money, or start more than four subagents at once
 
-A yes covers what was asked and nothing later. "Merge it if the checks pass" covers that one merge. Everything else that can be undone goes ahead without asking.
+A standing yes covers only the project and the actions it names. Any other yes covers what was asked and nothing later. "Merge it if the checks pass" covers that one merge. Everything else that can be undone goes ahead without asking.
 
 ## Playbooks
 

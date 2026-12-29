@@ -6,6 +6,6 @@
 4. Build in small steps. Each one ends in a check that passes. If the pieces are independent, they can go to subagents, each in its own worktree.
 5. Run it the way a user would. An unclear result is not a pass.
 6. Look for what a user meets at the edges: empty, slow, offline, small screen, dark mode, keyboard only.
-7. When Sofia is happy, follow [pull request](pull-request.md).
+7. When Sofia is happy, or has given a standing yes for this project, follow [pull request](pull-request.md).
 
 **Reply:** what it does now, the choices you made and why, how to try it, and what is still open.
