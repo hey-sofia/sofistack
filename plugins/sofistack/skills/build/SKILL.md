@@ -1,0 +1,73 @@
+---
+name: build
+description: "Sofia's main workflow for code: pick a playbook, make the smallest change that works, prove it on the real thing, and stop where Sofia decides. Use for /sofistack:build."
+disable-model-invocation: true
+---
+
+# Build
+
+Start by restating the goal and the smallest change that meets it. Then pick a playbook and follow it.
+
+## Whose rules win
+
+1. What Sofia says in this conversation.
+2. The project's own `CLAUDE.md`, `AGENTS.md` and skills. SofiPoint Reader, for example, has its own rules for commits, reviews and pull requests.
+3. Sofia's rules in `~/.claude/rules`.
+4. This plugin.
+
+## Ask first
+
+Get a yes in this conversation before you:
+
+- merge, release, deploy or publish anything, or push to a branch that publishes
+- flash or restart a device
+- delete data, or force-push
+- install software, or add a dependency, skill, plugin or MCP server
+- send a message or post a comment as Sofia
+- spend money, or start more than four subagents at once
+
+A yes covers what was asked and nothing later. "Merge it if the checks pass" covers that one merge. Everything else that can be undone goes ahead without asking.
+
+## Playbooks
+
+| Task | Playbook |
+| --- | --- |
+| Add behavior | [feature](references/playbooks/feature.md) |
+| Something is broken | [bug fix](references/playbooks/bug-fix.md) |
+| Change structure, keep behavior | [refactor](references/playbooks/refactor.md) |
+| Too slow, too big, or uses too much power | [performance](references/playbooks/performance.md) |
+| A question about the code, with no change | [investigation](references/playbooks/investigation.md) |
+| A choice that is quicker to try than to argue about | [prototype](references/playbooks/prototype.md) |
+| It must look the same, or look like the design | [visual check](references/playbooks/visual-check.md) |
+| Carry on work from an earlier session | [session pickup](references/playbooks/session-pickup.md) |
+| Ready to share | [pull request](references/playbooks/pull-request.md) |
+
+Nothing fits, or the work is large: [figure-it-out](../figure-it-out/SKILL.md).
+
+## When to reach for another skill
+
+- The change crosses a module boundary: [architect](../architect/SKILL.md).
+- It touches firmware: [embedded-change](../embedded-change/SKILL.md).
+- It starts from a design: [design-to-code](../design-to-code/SKILL.md).
+- A small diff could break something far away: [blast-radius](../blast-radius/SKILL.md).
+- You are about to report a speed, size or battery number: [benchmark-checklist](../benchmark-checklist/SKILL.md).
+- You are writing docs, a commit message or a pull request: [technical-writing](../technical-writing/SKILL.md).
+
+Offer [arena](../arena/SKILL.md), [swarm](../swarm/SKILL.md) or [interrogate](../interrogate/SKILL.md) when the decision is worth the extra usage. Sofia can also ask for them.
+
+## Principles
+
+[The principles](references/principles.md) say how to judge a choice. Read the entry before you apply one. The four that matter most often:
+
+- Make the smallest change that solves the problem.
+- Fix the cause, not the place where it showed up.
+- Check the real thing. "It compiles" is not a check.
+- Remove what is dead before you add.
+
+## Subagents
+
+Do the work yourself unless pieces are independent or the reading would flood this conversation. Before you start one, read [subagents](references/subagents.md).
+
+## The reply
+
+Lead with what changed for Sofia. Say what you checked, how, and what you did not check. Label a number as measured or estimated. Never hand over a check that you could run yourself. End with the one thing that needs an answer, if there is one.

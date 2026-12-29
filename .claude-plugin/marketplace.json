@@ -1,0 +1,12 @@
+{
+  "name": "sofistack",
+  "owner": { "name": "Sofia" },
+  "description": "Sofia's private skills for Claude Code.",
+  "plugins": [
+    {
+      "name": "sofistack",
+      "source": "./plugins/sofistack",
+      "description": "Coding, design and embedded skills, reviewed line by line and hosted privately."
+    }
+  ]
+}

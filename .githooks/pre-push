@@ -1,0 +1,12 @@
+#!/bin/sh
+# Check exactly what is being pushed, not the files that happen to be on disk.
+set -eu
+while read -r _local_ref sha _remote_ref _remote_sha; do
+  case "$sha" in *[!0]*) ;; *) continue ;; esac
+  dir=$(mktemp -d)
+  trap 'rm -rf "$dir"' EXIT
+  git archive "$sha" | tar -x -C "$dir"
+  node "$dir/scripts/check.mjs" "$dir"
+  node --test "$dir/scripts/check.test.mjs" >"$dir.log" 2>&1 || { cat "$dir.log"; rm -f "$dir.log"; exit 1; }
+  rm -rf "$dir" "$dir.log"
+done
