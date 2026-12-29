@@ -1,6 +1,6 @@
 ---
 name: sprite-art
-description: "Draw or edit Sofia's sprites, characters, icons and animation frames in their house style: clean hand-drawn lineart on a body the game can tint. Use for sofi-pixi, pocket-world, sleep-screen art, and any lil fella or doggo drawing."
+description: "Draw or edit Sofia's sprites, characters, icons and animation frames in their house style: clean hand-drawn lineart on a body the game can tint. Use for sofi-pixi, sleep-screen art, and any lil fella or doggo drawing."
 ---
 
 # Sprite art

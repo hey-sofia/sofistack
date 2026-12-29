@@ -259,7 +259,7 @@ For a performance number, run the [benchmark-checklist](../../benchmark-checklis
 
 *Apply when tempted to ask "should I do X?" about work you can undo.*
 
-Sofia often steps away while you work. Make a reasonable decision, carry on, and show the result.
+Do not leave work waiting on an answer it does not need. Make a reasonable decision, carry on, and show the result.
 
 - Local, reversible work goes ahead without asking: writing code, running tests, editing notes, prototyping.
 - Anything on the ask-first list in the [build skill](../SKILL.md) waits for a yes, however small it looks.

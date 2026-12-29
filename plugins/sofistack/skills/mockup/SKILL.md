@@ -11,7 +11,7 @@ Use **OpenPencil**. Use **Figma** only when Sofia names it, gives a Figma link, 
 
 ## Before you draw
 
-1. Read the project: colors, type, spacing, components, real copy and real images. Note light and dark mode and the sizes people use.
+1. Read the project: its [design tokens](../design-tokens/SKILL.md), colors, type, spacing, components, real copy and real images. Note light and dark mode and the sizes people use.
 2. Say in a sentence what the design is for and what should stand out.
 3. Look at what is already in the document. Add to it. Never overwrite or tidy up Sofia's own work.
 
@@ -21,10 +21,10 @@ Use **OpenPencil**. Use **Figma** only when Sofia names it, gives a Figma link, 
 - Use the project's own words and pictures. Before you write any new text, read [voice](../voice/SKILL.md). Mark anything invented as a placeholder.
 - Show phone and desktop when both matter, plus states that change the layout, such as empty, long text or an error.
 - Name layers for what they are.
-- For an open question, offer two or three directions that really differ. Do not offer one design in three colors.
+- For an open question, offer two or three directions that really differ. Do not offer one design in three colors. If the whole shape is open, offer [design-directions](../design-directions/SKILL.md), which costs more.
 - "Make this tighter" applies to the selected layer and nothing else.
 
-Look at an exported image of each finished part. Check for clipped text, overlaps, swapped fonts, weak contrast and uneven spacing, and fix them before you show Sofia.
+Look at an exported image of each finished part. Check for clipped text, overlaps, swapped fonts, weak contrast and uneven spacing, and fix them before you show Sofia. Then run the parts of [ui-check](../ui-check/SKILL.md) that a picture can answer.
 
 ### In OpenPencil
 

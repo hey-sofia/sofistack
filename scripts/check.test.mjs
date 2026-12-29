@@ -48,6 +48,8 @@ const bad = {
   "encoded content": [body("echo aGk= | base64 -d"), /decodes hidden/],
   "unapproved link": [body("See https://example.com/page"), /approved list/],
   "lookalike link": [body("https://github.com/cursor/plugins.example.com/x"), /approved list/],
+  "email address": [body("Write to someone@example.com."), /email address/],
+  "home folder path": [body("Look in /Users/someone/Code."), /home folder/],
   "zero-width character": [body("Say\u200b hello"), /hidden or control/],
   "right-to-left override": [body("Say \u202ehello"), /hidden or control/],
   "invisible tag characters": [body("Say \u{E0068}\u{E0069}"), /hidden or control/],

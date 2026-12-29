@@ -7,6 +7,7 @@ The one place that sets which model does which job. Pass `model` and `effort` on
 | Features, refactors, bug fixes, performance, judgment, prose | opus | medium |
 | Many small or mechanical jobs, and checking results | opus | low |
 | Arena candidates and interrogate reviewers | one each: fable low, opus low, inherit | |
+| Design directions | opus | medium |
 | Arena judge | opus | low |
 
 If a model is not available, use the nearest one that is, and say so.

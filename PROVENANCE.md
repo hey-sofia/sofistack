@@ -29,7 +29,9 @@ The safety check fails if a skill file has no row.
 | `create-verification-skill/references/feature-map-example/README.md` | `skills/create-verification-skill/references/feature-map-example/README.md` | unchanged |
 | `create-verification-skill/references/feature-map-example/create-note.md` | `skills/create-verification-skill/references/feature-map-example/create-note.md` | unchanged |
 | `create-verification-skill/references/feature-map-example/search.md` | `skills/create-verification-skill/references/feature-map-example/search.md` | unchanged |
+| `design-directions/SKILL.md` | new | written for this repo |
 | `design-to-code/SKILL.md` | new | written for this repo |
+| `design-tokens/SKILL.md` | new | written for this repo |
 | `device-test/SKILL.md` | new | written for this repo |
 | `eink-display/SKILL.md` | new | written for this repo |
 | `embedded-change/SKILL.md` | new | written for this repo |
@@ -50,6 +52,7 @@ The safety check fails if a skill file has no row.
 | `technical-writing/SKILL.md` | `skills/technical-writing/SKILL.md` | light edits |
 | `typescript-best-practices/SKILL.md` | `skills/typescript-best-practices/SKILL.md` | light edits |
 | `typescript-best-practices/references/patterns.md` | `skills/typescript-best-practices/references/patterns.md` | light edits |
+| `ui-check/SKILL.md` | new | written for this repo |
 | `unslop/SKILL.md` | `skills/unslop/SKILL.md` | unchanged |
 | `voice/SKILL.md` | new | written for this repo, from Sofia's own site text and notes |
 | `why/SKILL.md` | `skills/why/SKILL.md` | unchanged, except that Claude may load it by itself |

@@ -49,12 +49,14 @@ Nothing fits, or the work is large: [figure-it-out](../figure-it-out/SKILL.md).
 - The change crosses a module boundary: [architect](../architect/SKILL.md).
 - It touches firmware: [embedded-change](../embedded-change/SKILL.md).
 - It starts from a design: [design-to-code](../design-to-code/SKILL.md).
+- It adds or changes an interface that people use: [ui-check](../ui-check/SKILL.md).
+- It adds or changes shared colors, sizes or type: [design-tokens](../design-tokens/SKILL.md).
 - A small diff could break something far away: [blast-radius](../blast-radius/SKILL.md).
 - You are about to report a speed, size or battery number: [benchmark-checklist](../benchmark-checklist/SKILL.md).
 - You are writing words that people will see, such as a button, an error or a page: [voice](../voice/SKILL.md).
 - You are writing docs, a commit message or a pull request: [technical-writing](../technical-writing/SKILL.md).
 
-Offer [arena](../arena/SKILL.md), [swarm](../swarm/SKILL.md) or [interrogate](../interrogate/SKILL.md) when the decision is worth the extra usage. Sofia can also ask for them.
+Offer [design-directions](../design-directions/SKILL.md), [arena](../arena/SKILL.md), [swarm](../swarm/SKILL.md) or [interrogate](../interrogate/SKILL.md) when the decision is worth the extra usage. Sofia can also ask for them.
 
 ## Principles
 

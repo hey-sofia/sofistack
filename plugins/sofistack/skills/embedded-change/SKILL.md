@@ -1,6 +1,6 @@
 ---
 name: embedded-change
-description: "Plan, write or review firmware for small devices such as the ESP32: RAM, flash, power, timing, tasks and failure handling. Use for SofiPoint Reader, FreeInk, pocket-world firmware, and other C or C++ that runs on a board."
+description: "Plan, write or review firmware for small devices such as the ESP32: RAM, flash, power, timing, tasks and failure handling. Use for SofiPoint Reader, FreeInk, and other C or C++ that runs on a board."
 ---
 
 # Embedded change
@@ -9,8 +9,8 @@ description: "Plan, write or review firmware for small devices such as the ESP32
 
 Read the project's own guide first. It wins over this skill.
 
-- **SofiPoint Reader** (`~/Code/crosspoint-reader`): follow `AGENTS.md`, which points to the rules and skills in `.agents`. Allocation goes through `heap-discipline`. Finished firmware changes go through `firmware-handoff`. It also says who may commit, push, and open a pull request.
-- **pocket-world:** the rules of the world are plain C++ with nothing specific to the board, and the simulator runs the same code. Keep it that way, and test there first.
+- **SofiPoint Reader:** follow `AGENTS.md`, which points to the rules and skills in `.agents`. Allocation goes through `heap-discipline`. Finished firmware changes go through `firmware-handoff`. It also says who may commit, push, and open a pull request.
+- **A project with a simulator:** keep the rules in plain C++ with nothing specific to the board, so that the simulator runs the same code. Test there first.
 - **Anything else:** find the exact board, chip, RAM, flash and SDK version before you assume any of them.
 
 ## Before you write

@@ -17,7 +17,7 @@ A design export is a source of measurements. It is not code to paste. When we co
 
 ## Build it
 
-- Use what the project has. Map design colors to its existing tokens. Add a token only when nothing fits, and add a dependency or font only with a yes.
+- Use what the project has. Map design colors to its existing tokens. Add a token only when nothing fits, as [design-tokens](../design-tokens/SKILL.md) describes, and add a dependency or font only with a yes.
 - Work out how it behaves between the sizes that were drawn. The design will not tell you.
 - Use real elements: headings in order, buttons, links, lists, labels and alt text. Keep it usable by keyboard, and respect reduced motion.
 - Cover dark mode, long text and missing images, even if they were not drawn.
@@ -26,6 +26,6 @@ A design export is a source of measurements. It is not code to paste. When we co
 
 ## Check it
 
-Compare a screenshot with the design at the same width, then try the widths in between. Follow [visual check](../build/references/playbooks/visual-check.md) to make sure that nothing else moved.
+Compare a screenshot with the design at the same width, then try the widths in between. Follow [visual check](../build/references/playbooks/visual-check.md) to make sure that nothing else moved. For a new screen or control, finish with [ui-check](../ui-check/SKILL.md).
 
 **Reply:** what matches, where you left the design and why, and what the design did not answer.

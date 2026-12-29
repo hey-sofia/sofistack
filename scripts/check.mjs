@@ -9,6 +9,7 @@ const ROOT_FILES = new Set([
   ".claude-plugin/marketplace.json",
   ".githooks/pre-push",
   ".gitignore",
+  "LICENSE",
   "PROVENANCE.md",
   "README.md",
   "scripts/check.mjs",
@@ -35,6 +36,11 @@ const LINK_PREFIXES = ["https://github.com/cursor/plugins/"];
 
 const HIDDEN =
   /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F-\u009F\u00AD\u034F\u061C\u115F\u1160\u17B4\u17B5\u180B-\u180F\u200B-\u200F\u2028-\u202E\u2060-\u206F\u3164\uFE00-\uFE0F\uFEFF\uFFA0\uFFF0-\uFFFB\u{E0000}-\u{E0FFF}]/u;
+// The repo is public, so nothing in it should point to a person or their computer.
+const PERSONAL = [
+  [/\b[\w.+-]+@[\w-]+(\.[\w-]+)*\.[a-z]{2,}\b/i, "email address"],
+  [/(\/Users\/|\/home\/|\\Users\\)[\w.-]+/, "path to someone's home folder"],
+];
 const DOWNLOAD_AND_RUN = [
   [/\b(curl|wget|fetch)\b[^\n]*(\||&&|;)\s*(sudo\s+)?(env\s+)?(ba|z|da|fi)?sh\b/i, "pipes a download into a shell"],
   [/\b(curl|wget)\b[^\n]*\|\s*(sudo\s+)?(python|node|perl|ruby|bun|deno)/i, "pipes a download into an interpreter"],
@@ -102,6 +108,7 @@ export function check(root) {
       const at = index + 1;
       if (HIDDEN.test(line)) report(path, at, "hidden or control character");
       if (isChecker) return;
+      for (const [pattern, why] of PERSONAL) if (pattern.test(line)) report(path, at, why);
       const ownInstall = path === "README.md" && OWN_INSTALL.has(line);
       for (const [pattern, why] of DOWNLOAD_AND_RUN) {
         if (!ownInstall && pattern.test(line)) report(path, at, why);
