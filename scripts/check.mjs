@@ -1,6 +1,6 @@
 // Safety check for sofistack. No dependencies, no network, changes nothing.
 // Usage: node scripts/check.mjs [repo folder]
-import { lstatSync, readFileSync, readdirSync, existsSync } from "node:fs";
+import { existsSync, lstatSync, readFileSync, readdirSync, realpathSync } from "node:fs";
 import { basename, dirname, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -203,7 +203,8 @@ function checkProvenance(root, paths, report) {
   }
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+// Compare real paths: on a Mac, /var is a link to /private/var.
+if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
   const root = resolve(process.argv[2] ?? join(dirname(fileURLToPath(import.meta.url)), ".."));
   const problems = check(root);
   if (problems.length) {

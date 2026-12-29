@@ -1,12 +1,18 @@
 #!/bin/sh
 # Check exactly what is being pushed, not the files that happen to be on disk.
+# Anything other than a clear OK stops the push.
 set -eu
+dir=
+trap '[ -z "$dir" ] || rm -rf "$dir"' EXIT
 while read -r _local_ref sha _remote_ref _remote_sha; do
-  case "$sha" in *[!0]*) ;; *) continue ;; esac
+  case "$sha" in *[!0]*) ;; *) continue ;; esac # deleting a branch
   dir=$(mktemp -d)
-  trap 'rm -rf "$dir"' EXIT
   git archive "$sha" | tar -x -C "$dir"
-  node "$dir/scripts/check.mjs" "$dir"
-  node --test "$dir/scripts/check.test.mjs" >"$dir.log" 2>&1 || { cat "$dir.log"; rm -f "$dir.log"; exit 1; }
-  rm -rf "$dir" "$dir.log"
+  if ! result=$(node "$dir/scripts/check.mjs" "$dir" 2>&1) || [ "$result" != "OK: no problems found" ]; then
+    printf '%s\nPush stopped by the sofistack check.\n' "${result:-The check printed nothing.}" >&2
+    exit 1
+  fi
+  echo "$result" >&2
+  rm -rf "$dir"
+  dir=
 done

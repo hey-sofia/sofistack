@@ -22,7 +22,7 @@ Claude then runs a saved copy. Leave auto-update off for this marketplace, so th
 ## Change a skill
 
 1. Edit it here, on a branch.
-2. Run `node scripts/check.mjs`. If you added a file, give it a row in `PROVENANCE.md`.
+2. Run `node scripts/check.mjs`, and `node --test scripts/check.test.mjs` if you changed the check itself. If you added a file, give it a row in `PROVENANCE.md`.
 3. Try it without installing: `claude --plugin-dir ~/Code/sofistack/plugins/sofistack`.
 4. Raise `version` in `plugins/sofistack/.claude-plugin/plugin.json`. The installed copy ignores changes until you do.
 5. Read the diff, merge it, then update the plugin in `/plugin`.
