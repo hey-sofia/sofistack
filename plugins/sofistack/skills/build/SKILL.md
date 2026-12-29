@@ -51,6 +51,7 @@ Nothing fits, or the work is large: [figure-it-out](../figure-it-out/SKILL.md).
 - It starts from a design: [design-to-code](../design-to-code/SKILL.md).
 - A small diff could break something far away: [blast-radius](../blast-radius/SKILL.md).
 - You are about to report a speed, size or battery number: [benchmark-checklist](../benchmark-checklist/SKILL.md).
+- You are writing words that people will see, such as a button, an error or a page: [voice](../voice/SKILL.md).
 - You are writing docs, a commit message or a pull request: [technical-writing](../technical-writing/SKILL.md).
 
 Offer [arena](../arena/SKILL.md), [swarm](../swarm/SKILL.md) or [interrogate](../interrogate/SKILL.md) when the decision is worth the extra usage. Sofia can also ask for them.
@@ -70,4 +71,4 @@ Do the work yourself unless pieces are independent or the reading would flood th
 
 ## The reply
 
-Lead with what changed for Sofia. Say what you checked, how, and what you did not check. Label a number as measured or estimated. Never hand over a check that you could run yourself. End with the one thing that needs an answer, if there is one.
+Write it the way you would say it to a colleague: plain words, no pep, no stock phrases. Lead with what changed for Sofia. Say what you checked, how, and what you did not check. Label a number as measured or estimated. Never hand over a check that you could run yourself. End with the one thing that needs an answer, if there is one.

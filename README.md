@@ -4,7 +4,7 @@ Sofia's own skills for Claude Code: coding, design and embedded work. The repo i
 
 ## Skills
 
-**Claude uses these when they fit:** `architect`, `how`, `why`, `tdd`, `blast-radius`, `benchmark-checklist`, `technical-writing`, `typescript-best-practices`, `recall`, `mockup`, `design-to-code`, `sprite-art`, `embedded-change`, `device-test`, `eink-display`.
+**Claude uses these when they fit:** `architect`, `how`, `why`, `tdd`, `blast-radius`, `benchmark-checklist`, `technical-writing`, `typescript-best-practices`, `recall`, `voice`, `mockup`, `design-to-code`, `sprite-art`, `embedded-change`, `device-test`, `eink-display`.
 
 **These run only when you type them:** `build`, `figure-it-out`, `arena`, `swarm`, `interrogate`, `no-comments`, `unslop`, `teach`, `reframe`, `ketchup`, `reflect`, `correct`, `create-verification-skill`, `maintain-verification-skill`.
 

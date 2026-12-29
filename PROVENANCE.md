@@ -51,4 +51,5 @@ The safety check fails if a skill file has no row.
 | `typescript-best-practices/SKILL.md` | `skills/typescript-best-practices/SKILL.md` | light edits |
 | `typescript-best-practices/references/patterns.md` | `skills/typescript-best-practices/references/patterns.md` | light edits |
 | `unslop/SKILL.md` | `skills/unslop/SKILL.md` | unchanged |
+| `voice/SKILL.md` | new | written for this repo, from Sofia's own site text and notes |
 | `why/SKILL.md` | `skills/why/SKILL.md` | unchanged, except that Claude may load it by itself |

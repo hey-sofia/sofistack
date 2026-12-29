@@ -21,6 +21,7 @@ A design export is a source of measurements. It is not code to paste. When we co
 - Work out how it behaves between the sizes that were drawn. The design will not tell you.
 - Use real elements: headings in order, buttons, links, lists, labels and alt text. Keep it usable by keyboard, and respect reduced motion.
 - Cover dark mode, long text and missing images, even if they were not drawn.
+- Keep the design's words. For text it does not have, such as errors and alt text, follow [voice](../voice/SKILL.md).
 - Match the project's Tailwind version, if it uses Tailwind. sofiaa was on version 3 when we last looked, and the exports assumed 4.
 
 ## Check it
