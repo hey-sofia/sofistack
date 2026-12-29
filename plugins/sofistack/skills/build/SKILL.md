@@ -1,6 +1,6 @@
 ---
 name: build
-description: "Sofia's main workflow for code: pick a playbook, make the smallest change that works, prove it on the real thing, and stop where Sofia decides. Use for /sofistack:build."
+description: "The main workflow for code: pick a playbook, make the smallest change that works, prove it on the real thing, and stop where the user decides. Use for /sofistack:build."
 disable-model-invocation: true
 ---
 
@@ -10,21 +10,22 @@ Start by restating the goal and the smallest change that meets it. Then pick a p
 
 ## Whose rules win
 
-1. What Sofia says in this conversation.
+1. What the user says in this conversation.
 2. A rule in `~/.claude/rules` that names this project.
 3. The project's own `CLAUDE.md`, `AGENTS.md` and skills.
-4. Sofia's other rules in `~/.claude/rules`.
+4. The user's other rules in `~/.claude/rules`.
 5. This plugin.
 
 ## Ask first
 
-Get a yes in this conversation before you do any of these, unless one of Sofia's own rules in `~/.claude/rules` already gives it:
+Get a yes in this conversation before you do any of these, unless one of the user's own rules in `~/.claude/rules` already gives it:
 
-- merge, release, deploy or publish anything, or push to a branch that publishes
+- release, deploy or publish anything, or push straight to the default branch
+- merge, except where [hands-off-prs](../hands-off-prs/SKILL.md) allows it
 - flash or restart a device
 - delete data, or force-push
 - install software, or add a dependency, skill, plugin or MCP server
-- send a message or post a comment as Sofia
+- send a message or post a comment as the user
 - spend money, or start more than four subagents at once
 
 A standing yes covers only the project and the actions it names. Any other yes covers what was asked and nothing later. "Merge it if the checks pass" covers that one merge. Everything else that can be undone goes ahead without asking.
@@ -58,7 +59,7 @@ Nothing fits, or the work is large: [figure-it-out](../figure-it-out/SKILL.md).
 - The work is finished and ready for a pull request: [hands-off-prs](../hands-off-prs/SKILL.md).
 - You are writing docs, a commit message or a pull request: [technical-writing](../technical-writing/SKILL.md).
 
-Offer [design-directions](../design-directions/SKILL.md), [arena](../arena/SKILL.md), [swarm](../swarm/SKILL.md) or [interrogate](../interrogate/SKILL.md) when the decision is worth the extra usage. Sofia can also ask for them.
+Offer [design-directions](../design-directions/SKILL.md), [arena](../arena/SKILL.md), [swarm](../swarm/SKILL.md) or [interrogate](../interrogate/SKILL.md) when the decision is worth the extra usage. The user can also ask for them.
 
 ## Principles
 
@@ -75,4 +76,4 @@ Do the work yourself unless pieces are independent or the reading would flood th
 
 ## The reply
 
-Write it the way you would say it to a colleague: plain words, no pep, no stock phrases. Lead with what changed for Sofia. Say what you checked, how, and what you did not check. Label a number as measured or estimated. Never hand over a check that you could run yourself. End with the one thing that needs an answer, if there is one.
+Write it the way you would say it to a colleague: plain words, no pep, no stock phrases. Lead with what changed for the user. Say what you checked, how, and what you did not check. Label a number as measured or estimated. Never hand over a check that you could run yourself. End with the one thing that needs an answer, if there is one.

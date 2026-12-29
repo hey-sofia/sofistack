@@ -1,6 +1,6 @@
 ---
 name: eink-display
-description: "Work on e-ink screens: refresh modes, ghosting, sleep screens, waiting time, and layouts or art for black-and-white panels. Use for any display change in SofiPoint Reader or FreeInk, or another e-ink project."
+description: "Work on e-ink screens: refresh modes, ghosting, sleep screens, waiting time, and layouts or art for black-and-white panels. Use for any display change on an e-reader or another e-ink device."
 ---
 
 # E-ink display
@@ -10,14 +10,14 @@ The project's own display rules and the pinned library source come first. Panels
 ## Refresh and ghosting
 
 - A fast refresh leaves traces. A full, flashing one clears them. Each change trades speed for cleanness.
-- **Do not go back to one short refresh after waking.** SofiPoint tried it and undid it. The sleep screen showed through on Home and on book pages, even after short sleeps. Black areas were the cause, not the time asleep.
+- **Be wary of one short refresh after waking.** On the X3 it was tried and undone. The sleep screen showed through on Home and on book pages, even after short sleeps. Black areas were the cause, not the time asleep.
 - Dark areas are the worst case. Test with the darkest screen going to the lightest page.
-- Ghosting can only be judged by eye, on the device. No test, log or screenshot shows it. Ask Sofia, and say where to look: margins, between lines, and light covers.
-- Keep the regular full refresh while reading, unless Sofia asks to change it.
+- Ghosting can only be judged by eye, on the device. No test, log or screenshot shows it. Ask the user, and say where to look: margins, between lines, and light covers.
+- Keep the regular full refresh while reading, unless the user asks to change it.
 
 ## Speed
 
-- Time the whole wait before you blame the panel. In SofiPoint, going to sleep from a book took 5.7 seconds. The screen was white for 3.4 of those, and 2.3 of the 3.4 went on reading the cover from the SD card three times.
+- Time the whole wait before you blame the panel. In one e-reader, going to sleep from a book took 5.7 seconds. The screen was white for 3.4 of those, and 2.3 of the 3.4 went on reading the cover from the SD card three times.
 - Do slow work while the panel is busy or while something useful is on screen, not while it is blank.
 - Do not trust a comment about how long a refresh takes. Measure it.
 - Look for passes that prepare for a quick update when a full repaint comes next.

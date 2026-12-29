@@ -1,6 +1,6 @@
 ---
 name: embedded-change
-description: "Plan, write or review firmware for small devices such as the ESP32: RAM, flash, power, timing, tasks and failure handling. Use for SofiPoint Reader, FreeInk, and other C or C++ that runs on a board."
+description: "Plan, write or review firmware for small devices such as the ESP32: RAM, flash, power, timing, tasks and failure handling. Use for C or C++ that runs on a board."
 ---
 
 # Embedded change
@@ -9,15 +9,15 @@ description: "Plan, write or review firmware for small devices such as the ESP32
 
 Read the project's own guide first. It wins over this skill.
 
-- **SofiPoint Reader:** follow `AGENTS.md`, which points to the rules and skills in `.agents`. Allocation goes through `heap-discipline`. Finished firmware changes go through `firmware-handoff`. For commits, pushes and pull requests, follow [pull request](../build/references/playbooks/pull-request.md).
+- **Its own rules:** follow its `AGENTS.md`, `CLAUDE.md` and skills for memory, reviews and handover.
 - **A project with a simulator:** keep the rules in plain C++ with nothing specific to the board, so that the simulator runs the same code. Test there first.
-- **Anything else:** find the exact board, chip, RAM, flash and SDK version before you assume any of them.
+- **Every project:** find the exact board, chip, RAM, flash and SDK version before you assume any of them.
 
 ## Before you write
 
 Answer these in a few lines:
 
-1. **What does it need?** Tie the change to something Sofia asked for. Check whether the firmware or SDK already does it.
+1. **What does it need?** Tie the change to something the user asked for. Check whether the firmware or SDK already does it.
 2. **RAM.** The worst case in bytes, what else is in memory at that moment, and the largest single block. Free memory in total does not prove that a block will fit.
 3. **Flash.** What it adds to every build, including builds that do not use it. Templates and per-item fields multiply.
 4. **Time.** What it blocks, and for how long. Screens and SD cards usually cost far more than the CPU does.

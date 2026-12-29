@@ -1,12 +1,12 @@
 {
   "name": "sofistack",
   "owner": { "name": "Sofia" },
-  "description": "Sofia's skills for Claude Code: coding, design and embedded work.",
+  "description": "Skills for Claude Code: coding, design and embedded work.",
   "plugins": [
     {
       "name": "sofistack",
       "source": "./plugins/sofistack",
-      "description": "Sofia's skills for Claude Code: coding, design and embedded work."
+      "description": "Skills for Claude Code: coding, design and embedded work."
     }
   ]
 }

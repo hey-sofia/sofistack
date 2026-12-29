@@ -50,6 +50,7 @@ const bad = {
   "lookalike link": [body("https://github.com/cursor/plugins.example.com/x"), /approved list/],
   "email address": [body("Write to someone@example.com."), /email address/],
   "home folder path": [body("Look in /Users/someone/Code."), /home folder/],
+  "maintainer's project": [body("Follow the SofiPoint rules."), /names the maintainer/],
   "zero-width character": [body("Say\u200b hello"), /hidden or control/],
   "right-to-left override": [body("Say \u202ehello"), /hidden or control/],
   "invisible tag characters": [body("Say \u{E0068}\u{E0069}"), /hidden or control/],

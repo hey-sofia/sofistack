@@ -5,7 +5,7 @@ description: "Test a screen, page or mockup for usability and accessibility: can
 
 # UI check
 
-Report problems. Do not fix them unless Sofia asked for that too. To find out whether something moved, use [visual check](../build/references/playbooks/visual-check.md) instead.
+Report problems. Do not fix them unless the user asked for that too. To find out whether something moved, use [visual check](../build/references/playbooks/visual-check.md) instead.
 
 You are not a user. These checks find known kinds of problem. They do not show that people understand or like it.
 
@@ -63,7 +63,7 @@ E-ink and game screens need their own judgment. See [eink-display](../eink-displ
 
 ## 5. Suggest a test with people
 
-When the open question is whether people will get it, say so, and write a test Sofia can run in ten minutes with three to five people:
+When the open question is whether people will get it, say so, and write a test the user can run in ten minutes with three to five people:
 
 - **First look:** show it for five seconds, take it away, and ask what it was and what they could do there.
 - **One task:** give the goal without using words from the screen. Then stay quiet and watch. Note where they stop, go back or guess.

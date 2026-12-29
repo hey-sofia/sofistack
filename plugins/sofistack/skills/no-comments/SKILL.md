@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # No comments
 
-Look at the comments that the current change adds, or in the files Sofia names. Leave the rest of the repo alone, and leave upstream's comments alone in a fork. If the project has a comment style, it wins.
+Look at the comments that the current change adds, or in the files the user names. Leave the rest of the repo alone, and leave upstream's comments alone in a fork. If the project has a comment style, it wins.
 
 Keep a comment only if it is:
 

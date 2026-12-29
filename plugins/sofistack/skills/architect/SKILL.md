@@ -13,4 +13,4 @@ Pick the one where each piece of state has one owner, each task has one way to d
 - In a fork, prefer the shape that touches fewer upstream files.
 - If the two shapes are close, or the choice is hard to undo, offer to run an [arena](../arena/SKILL.md).
 
-Show the sketch you chose, the one you rejected and why, and the first step to build. If Sofia asked for a plan, stop there.
+Show the sketch you chose, the one you rejected and why, and the first step to build. If the user asked for a plan, stop there.

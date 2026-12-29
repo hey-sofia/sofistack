@@ -21,7 +21,7 @@ If a model is not available, use the nearest one that is, and say so.
 
 A subagent knows only what the brief says. Include:
 
-1. Sofia's goal, then this piece of it.
+1. The user's goal, then this piece of it.
 2. The files to read, by path, and what is already ruled out.
 3. What it may change, and what done looks like.
 4. How to check the result, and what to report back.

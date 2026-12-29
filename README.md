@@ -1,8 +1,8 @@
 # sofistack
 
-sofistack is a personal set of skills for Claude Code, covering coding, design and embedded work. It is based on [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, and most of the coding skills started there. It is not an official pstack release.
+sofistack is a set of skills for Claude Code, covering coding, design and embedded work. It is based on [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, and most of the coding skills started there. It is not an official pstack release.
 
-It is written for one person, so the skills talk about Sofia, Sofia's projects and how Sofia likes things done. You are welcome to read it, borrow from it or fork it. To use it yourself, fork it and change those parts, starting with `voice`, `sprite-art` and `build`.
+The skills work in any project. They read its own rules, styles and tools first, and follow those.
 
 pstack is shared under the MIT licence, which is kept in [THIRD_PARTY_LICENSES.md](plugins/sofistack/THIRD_PARTY_LICENSES.md). [PROVENANCE.md](PROVENANCE.md) lists where every skill file came from and how much it changed.
 
@@ -12,14 +12,14 @@ This compares sofistack with pstack 0.15.48, the version it was adapted from.
 
 ### What sofistack adds
 
-- **Design**: `mockup` draws screens in OpenPencil, or in Figma when asked. `design-directions` has several agents design the same thing from different starting points. `ui-check` tests usability and accessibility. `design-tokens` sets up shared colors and sizes, and keeps design and code in line. `design-to-code` builds a design by hand to fit the project. `sprite-art` keeps new drawings in the lil fella and doggo style.
-- **Embedded**: `embedded-change` covers memory, flash and power. `device-test` covers flashing and testing on a real device. `eink-display` covers refreshes and ghosting, from work on SofiPoint Reader.
-- **Voice**: `voice` sets how buttons, messages and pages should sound. pstack's writing skills cover documents, not the words on a screen.
+- **Design**: `mockup` draws screens in OpenPencil, or in Figma when asked. `design-directions` has several agents design the same thing from different starting points. `ui-check` tests usability and accessibility. `design-tokens` sets up shared colors and sizes, and keeps design and code in line. `design-to-code` builds a design by hand to fit the project. `sprite-art` matches new drawings to the ones a project already has.
+- **Embedded**: `embedded-change` covers memory, flash and power. `device-test` covers flashing and testing on a real device. `eink-display` covers refreshes and ghosting.
+- **Voice**: `voice` helps buttons, messages and pages sound like the people behind the project. pstack's writing skills cover documents, not the words on a screen.
 
 ### What works differently
 
 - **Made for Claude Code**: pstack is written for Cursor, with a guide that translates it for Claude Code. sofistack has no translation step.
-- **Asks first**: pstack lets most outside actions go ahead without asking. sofistack asks before it merges, publishes, flashes a device, deletes or installs anything. `hands-off-prs` lets Sofia say yes once for a project, so that checked work is merged when its pull request checks pass.
+- **Asks first**: pstack lets most outside actions go ahead without asking. sofistack asks before it publishes, flashes a device, deletes or installs anything. Pull requests and merges depend on the work, as described below.
 - **Loads by itself**: Claude can pick up 19 of the 34 skills when they fit. Most of pstack's have to be typed.
 - **One main workflow**: `build` replaces `poteto-mode`, with nine shorter playbooks. The 24 principle skills are now one file.
 - **Model choices in the repo**: one table sets which model does which job, instead of a setup command and a rules file.
@@ -43,6 +43,21 @@ If you want any of those, or something that is kept up to date for you, use psta
 
 Type them with the prefix, such as `/sofistack:build`. That one is the main workflow, and the best place to start.
 
+## Pull requests and merges
+
+**sofistack can open and merge pull requests without asking.** It opens one when the work was agreed and checked: any mockup approved, tests passing, and the change tried for real. It merges when checks that build or test the code pass on the latest commit. If merging publishes your site, that publishes it.
+
+It asks before merging if the repo has no such checks, if something could not be tested, if the change edits the checks or adds a dependency, or if the repo belongs to someone else.
+
+To always be asked, say so in the project's `CLAUDE.md`, or in `~/.claude/rules` for every project. The full list is in [hands-off-prs](plugins/sofistack/skills/hands-off-prs/SKILL.md).
+
+## Make it yours
+
+These files are optional, and stay on your computer:
+
+- `~/.claude/sofistack/voice.md`: a few lines you wrote, and what you like and dislike. `voice` follows it in your own projects.
+- `~/.claude/sofistack/art-style.md`: how your drawings look. `sprite-art` follows it.
+
 ## Install
 
 ```sh
@@ -64,13 +79,13 @@ Which model does which job is set in one place: `plugins/sofistack/skills/build/
 
 ## What keeps it safe
 
-- The plugin holds only Markdown. The check refuses scripts, hooks, MCP servers, commands that run when a skill loads, pre-approved tools, installers, unknown links, hidden characters and symbolic links. It also refuses email addresses and home folder paths, because the repo is public.
+- The plugin holds only Markdown. The check refuses scripts, hooks, MCP servers, commands that run when a skill loads, pre-approved tools, installers, unknown links, hidden characters and symbolic links. It also refuses email addresses, home folder paths and the maintainer's own project names, so that the skills stay general.
 - The check runs before each push, on exactly what is being pushed. After a fresh clone, turn it on with `git config core.hooksPath .githooks`.
 - The check finds known tricks. It cannot tell whether a sentence is good advice, so read every change.
 
-## Pull requests
+## Contributing
 
-Pull requests aren't accepted, because everything here becomes instructions to an agent on Sofia's computer. If you spot a mistake, open an issue.
+Pull requests aren't accepted, because everything here becomes instructions to an agent on people's computers. If you spot a mistake, open an issue.
 
 ## Licence
 

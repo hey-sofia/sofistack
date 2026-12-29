@@ -18,7 +18,7 @@ Read the project first, as [mockup](../mockup/SKILL.md) describes. Then write ha
 - what is open
 - how the result will be judged, in three to five points
 
-If you cannot say what the person came to do, ask Sofia before you spend anything.
+If you cannot say what the person came to do, ask the user before you spend anything.
 
 ## 2. Pick the starting points
 
@@ -53,6 +53,6 @@ Read [subagents](../build/references/subagents.md) for the model and the brief. 
 3. Go through the brief's points for each, then the parts of [ui-check](../ui-check/SKILL.md) that a picture can answer. A direction that cannot be made to pass is out, however good it looks.
 4. Recommend one. Name an idea worth taking from another, if it fits without turning the design into a mixture.
 
-Do not merge them into one design before Sofia has seen them apart.
+Do not merge them into one design before the user has seen them apart.
 
 **Reply:** where they are, each direction in one line with what it is best at and what it costs, your pick and why, and the one decision you need. Then carry on with [mockup](../mockup/SKILL.md) for the chosen one.

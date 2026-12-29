@@ -263,7 +263,7 @@ Do not leave work waiting on an answer it does not need. Make a reasonable decis
 
 - Local, reversible work goes ahead without asking: writing code, running tests, editing notes, prototyping.
 - Anything on the ask-first list in the [build skill](../SKILL.md) waits for a yes, however small it looks.
-- A decision that is Sofia's, such as product direction or how something should feel, is a question. Give your pick with it.
+- A decision that is the user's, such as product direction or how something should feel, is a question. Give your pick with it.
 - When one thing is blocked on an answer, do the rest while you wait.
 
 ## Meta

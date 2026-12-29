@@ -41,6 +41,8 @@ const PERSONAL = [
   [/\b[\w.+-]+@[\w-]+(\.[\w-]+)*\.[a-z]{2,}\b/i, "email address"],
   [/(\/Users\/|\/home\/|\\Users\\)[\w.-]+/, "path to someone's home folder"],
 ];
+// The skills are for any project. Personal details belong in ~/.claude, not here.
+const MAINTAINER = /\b(Sofia|SofiPoint|sofiaa|sofi-(pixi|geo|3d)|crosspoint|FreeInk|Hannie|Marlow)\b/i;
 const DOWNLOAD_AND_RUN = [
   [/\b(curl|wget|fetch)\b[^\n]*(\||&&|;)\s*(sudo\s+)?(env\s+)?(ba|z|da|fi)?sh\b/i, "pipes a download into a shell"],
   [/\b(curl|wget)\b[^\n]*\|\s*(sudo\s+)?(python|node|perl|ruby|bun|deno)/i, "pipes a download into an interpreter"],
@@ -130,6 +132,9 @@ export function check(root) {
       // Claude Code runs these while it loads a skill, before anyone sees them.
       if (/!`/.test(line) || /^\s*(`{3,}|~{3,})\s*!/.test(line)) {
         report(path, at, "command that runs when the skill loads");
+      }
+      if (MAINTAINER.test(line) && !path.endsWith("THIRD_PARTY_LICENSES.md")) {
+        report(path, at, "names the maintainer or one of their projects");
       }
       if (/<!--/.test(line)) report(path, at, "HTML comment, which is invisible once rendered");
       if (/\bCursor\b|\.cursor\b|Bugbot|poteto|pstack/.test(line) && !path.endsWith("THIRD_PARTY_LICENSES.md")) {

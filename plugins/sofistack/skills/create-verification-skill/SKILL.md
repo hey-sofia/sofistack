@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Every serious project needs a scripted way to drive the real app and prove behavior: launch it, exercise a feature the way a user would, and capture evidence. This skill generates that as a project-local skill (`.claude/skills/verify-<app>/`) tailored to the repo. You write the generator's output for the next agent, not for a human: it will be read cold, mid-task, by an agent that has never seen the app.
 
-If the repo already has a skill that checks the running app, such as sofiaa's `visual-check` or SofiPoint Reader's `flash-x3`, extend that one instead of adding a second.
+If the repo already has a skill that checks the running app, such as a visual check or a flashing script, extend that one instead of adding a second.
 
 ## 1. Interview the repo, not the user
 
