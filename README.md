@@ -19,8 +19,8 @@ This compares sofistack with pstack 0.15.48, the version it was adapted from.
 ### What works differently
 
 - **Made for Claude Code**: pstack is written for Cursor, with a guide that translates it for Claude Code. sofistack has no translation step.
-- **Asks first**: pstack lets most outside actions go ahead without asking. sofistack asks before it merges, publishes, flashes a device, deletes or installs anything.
-- **Loads by itself**: Claude can pick up 18 of the 33 skills when they fit. Most of pstack's have to be typed.
+- **Asks first**: pstack lets most outside actions go ahead without asking. sofistack asks before it merges, publishes, flashes a device, deletes or installs anything. `hands-off-prs` lets Sofia say yes once for a project, so that checked work is merged when its pull request checks pass.
+- **Loads by itself**: Claude can pick up 19 of the 34 skills when they fit. Most of pstack's have to be typed.
 - **One main workflow**: `build` replaces `poteto-mode`, with nine shorter playbooks. The 24 principle skills are now one file.
 - **Model choices in the repo**: one table sets which model does which job, instead of a setup command and a rules file.
 - **Updates by hand**: nothing is fetched from pstack, so its fixes and new skills don't arrive here unless someone reads them and copies them in.
@@ -37,7 +37,7 @@ If you want any of those, or something that is kept up to date for you, use psta
 
 ## Skills
 
-**Claude uses these when they fit:** `architect`, `how`, `why`, `tdd`, `blast-radius`, `benchmark-checklist`, `technical-writing`, `typescript-best-practices`, `recall`, `voice`, `mockup`, `design-to-code`, `design-tokens`, `ui-check`, `sprite-art`, `embedded-change`, `device-test`, `eink-display`.
+**Claude uses these when they fit:** `architect`, `how`, `why`, `tdd`, `blast-radius`, `benchmark-checklist`, `technical-writing`, `typescript-best-practices`, `recall`, `voice`, `mockup`, `design-to-code`, `design-tokens`, `ui-check`, `hands-off-prs`, `sprite-art`, `embedded-change`, `device-test`, `eink-display`.
 
 **These run only when you type them:** `build`, `figure-it-out`, `design-directions`, `arena`, `swarm`, `interrogate`, `no-comments`, `unslop`, `teach`, `reframe`, `ketchup`, `reflect`, `correct`, `create-verification-skill`, `maintain-verification-skill`.
 

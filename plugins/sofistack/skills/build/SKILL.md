@@ -55,6 +55,7 @@ Nothing fits, or the work is large: [figure-it-out](../figure-it-out/SKILL.md).
 - A small diff could break something far away: [blast-radius](../blast-radius/SKILL.md).
 - You are about to report a speed, size or battery number: [benchmark-checklist](../benchmark-checklist/SKILL.md).
 - You are writing words that people will see, such as a button, an error or a page: [voice](../voice/SKILL.md).
+- The work is finished and ready for a pull request: [hands-off-prs](../hands-off-prs/SKILL.md).
 - You are writing docs, a commit message or a pull request: [technical-writing](../technical-writing/SKILL.md).
 
 Offer [design-directions](../design-directions/SKILL.md), [arena](../arena/SKILL.md), [swarm](../swarm/SKILL.md) or [interrogate](../interrogate/SKILL.md) when the decision is worth the extra usage. Sofia can also ask for them.
