@@ -13,7 +13,7 @@ This compares sofistack with pstack 0.15.48, the version it was adapted from.
 ### What sofistack adds
 
 - **Design**: `mockup` draws screens in OpenPencil, or in Figma when asked. `design-directions` has several agents design the same thing from different starting points. `ui-check` tests usability and accessibility. `design-tokens` sets up shared colors and sizes, and keeps design and code in line. `design-to-code` builds a design by hand to fit the project. `sprite-art` matches new drawings to the ones a project already has.
-- **Embedded**: `embedded-change` covers memory, flash and power. `device-test` covers flashing and testing on a real device. `eink-display` covers refreshes and ghosting.
+- **Embedded**: `embedded-change` covers memory, flash and power. `device-test` covers flashing and testing on a real device, and system changes on embedded Linux. `eink-display` covers refreshes and ghosting.
 - **Voice**: `voice` helps buttons, messages and pages sound like the people behind the project. pstack's writing skills cover documents, not the words on a screen.
 
 ### What works differently
@@ -81,6 +81,7 @@ Which model does which job is set in one place: `plugins/sofistack/skills/build/
 
 - The plugin holds only Markdown. The check refuses scripts, hooks, MCP servers, commands that run when a skill loads, pre-approved tools, installers, unknown links, hidden characters and symbolic links. It also refuses email addresses, home folder paths and the maintainer's own project names, so that the skills stay general.
 - The check runs before each push, on exactly what is being pushed. After a fresh clone, turn it on with `git config core.hooksPath .githooks`.
+- The skills are advice, not a lock. Claude may not open one when it should, and nothing here can stop a command from running. Before Claude changes how a device starts, make sure you have a way back in that doesn't need its network or SSH.
 - The check finds known tricks. It cannot tell whether a sentence is good advice, so read every change.
 
 ## Contributing

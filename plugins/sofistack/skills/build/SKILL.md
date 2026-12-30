@@ -22,7 +22,7 @@ Get a yes in this conversation before you do any of these, unless one of the use
 
 - release, deploy or publish anything, or push straight to the default branch
 - merge, except where [hands-off-prs](../hands-off-prs/SKILL.md) allows it
-- flash or restart a device
+- flash or restart a device, or change its system files
 - delete data, or force-push
 - install software, or add a dependency, skill, plugin or MCP server
 - send a message or post a comment as the user
@@ -50,6 +50,7 @@ Nothing fits, or the work is large: [figure-it-out](../figure-it-out/SKILL.md).
 
 - The change crosses a module boundary: [architect](../architect/SKILL.md).
 - It touches firmware: open [embedded-change](../embedded-change/SKILL.md) before you write any, including in a new project. Open [device-test](../device-test/SKILL.md) before the first flash.
+- It changes how a device starts, such as a service, a mount or a boot file, even over SSH: open [device-test](../device-test/SKILL.md) before you touch the device.
 - It starts from a design: [design-to-code](../design-to-code/SKILL.md).
 - It adds or changes an interface that people use: [ui-check](../ui-check/SKILL.md).
 - It adds or changes shared colors, sizes or type: [design-tokens](../design-tokens/SKILL.md).
