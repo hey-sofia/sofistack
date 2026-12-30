@@ -18,11 +18,19 @@ Read the project's own guide first. It wins over this skill.
 Answer these in a few lines:
 
 1. **What does it need?** Tie the change to something the user asked for. Check whether the firmware or SDK already does it.
-2. **RAM.** The worst case in bytes, what else is in memory at that moment, and the largest single block. Free memory in total does not prove that a block will fit.
+2. **RAM.** The worst case in bytes, what else is in memory at that moment, and the largest single block. Free memory in total does not prove that a block will fit. Count the stack too: big local variables, and several large objects alive in one function, can overflow a task that has only a few kilobytes.
 3. **Flash.** What it adds to every build, including builds that do not use it. Templates and per-item fields multiply.
 4. **Time.** What it blocks, and for how long. Screens and SD cards usually cost far more than the CPU does.
-5. **Power.** Does it keep the chip awake, wake it more often, or leave something switched on?
+5. **Power.** Does it keep the chip awake, wake it more often, or leave something switched on? If the chip sleeps, even for milliseconds, list the pins that must keep their level through it, as below.
 6. **Failure.** What happens when memory runs out, the card is missing, the write is cut off, the network drops, or the battery dies half way.
+
+## Pins that keep the device on
+
+On some boards one pin connects the battery, and it may also power a card or a sensor. If it drops during sleep, the device switches off. On a cable, nothing seems wrong.
+
+- Find every pin that must hold its level in sleep, what it powers, and what happens if it drops. Check the schematic, the board profile and other firmware for the same board. A comment that names one job for a pin may have missed the other.
+- Search the libraries for code that sets or releases those pins. Starting a card or a display can undo a hold that you set at startup.
+- Set the level and the hold just before each sleep, not once at startup.
 
 ## While you write
 
@@ -36,6 +44,6 @@ Answer these in a few lines:
 
 ## Check
 
-Run the project's own build, tests and static checks. Compare flash and RAM use with the build before the change. A passing build and passing tests say nothing about sleep, display, buttons, battery or USB. For those, use [device-test](../device-test/SKILL.md). For screen changes, read [eink-display](../eink-display/SKILL.md).
+Run the project's own build, tests and static checks. Compare flash and RAM use with the build before the change. Tests on a computer cannot show a stack overflow, because a computer has far more stack. After a change to drawing, parsing or anything else with large locals, log the least stack left on the device, in the heaviest case. A passing build and passing tests say nothing about sleep, display, buttons, battery or USB. For those, use [device-test](../device-test/SKILL.md). For screen changes, read [eink-display](../eink-display/SKILL.md).
 
 **Reply:** what changed, the cost in RAM, flash and time (measured or estimated), what happens when it fails, and what only the device can show.

@@ -28,6 +28,9 @@ Then try it badly: wrong input, the back button, a double press, a slow or lost 
 ## 3. Look for the usual problems (M)
 
 - It does not show what is happening, or how far along it is.
+- It ignores input without saying so. If something is unavailable, paused, asleep or missing, show that and say why, and what would change it.
+- It acts by itself without warning. If the system is about to take a turn or move on, show that it is coming and let people stop it.
+- A number or label could belong to more than one thing, such as "1 of 3" beside two things that can be counted.
 - It uses the system's words and not the reader's.
 - There is no way out, no undo, or a dangerous action sits beside a common one.
 - The same thing looks or behaves differently in two places, or unlike what people know from elsewhere.

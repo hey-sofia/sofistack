@@ -28,7 +28,8 @@ Not every odd value is a problem. One-off artwork, a tint chosen by a game at ru
 - **Name by job when the job repeats.** `periwinkle-medium` says what a color is. `text-muted` says when to use it, and can change in dark mode. Keep the plain palette, and add job names for text, page, card, border, accent, focus and error only where they are used.
 - **Stop at two layers**, palette and job. A small project may need only the first. Add names for single components only when several themes need them.
 - **Few steps.** Take spacing and type sizes from what is used most, and round the strays to those. Changing a stray changes how the page looks, so show it.
-- **Both themes at once.** Every job color has its light and dark value from the start. Check the pairs with the contrast checks in [ui-check](../ui-check/SKILL.md).
+- **States as a set.** A selected, hover or disabled state is a fill, a text color, an outline and a shadow together. Change them together, and look at the state in every place it appears.
+- **Both themes at once.** Every job color has its light and dark value from the start. Check the pairs with the contrast checks in [ui-check](../ui-check/SKILL.md). Then look at both themes side by side, in case a color left in one now looks borrowed from the other.
 
 ## Move code over
 

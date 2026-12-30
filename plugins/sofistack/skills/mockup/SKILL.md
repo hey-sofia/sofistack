@@ -9,6 +9,8 @@ description: "Design a screen, page or component on a canvas before building it,
 
 Use **OpenPencil**. Use **Figma** only when the user names it, gives a Figma link, or the work continues in an existing Figma file. If the chosen tool is not connected, say so and stop. Do not switch without asking.
 
+**The project's own code** can be the better canvas when the screen already exists and the question is about color, spacing, line weight or a small layout change. Render the variants with the real drawing code or on the real page, in a scratch copy, and show pictures side by side with how it looks now. Say that you are doing this. If the user asked for a design tool, use that.
+
 ## Before you draw
 
 1. Read the project: its [design tokens](../design-tokens/SKILL.md), colors, type, spacing, components, real copy and real images. Note light and dark mode and the sizes people use.
@@ -24,7 +26,7 @@ Use **OpenPencil**. Use **Figma** only when the user names it, gives a Figma lin
 - For an open question, offer two or three directions that really differ. Do not offer one design in three colors. If the whole shape is open, offer [design-directions](../design-directions/SKILL.md), which costs more.
 - "Make this tighter" applies to the selected layer and nothing else.
 
-Look at an exported image of each finished part. Check for clipped text, overlaps, swapped fonts, weak contrast and uneven spacing, and fix them before you show the user. Then run the parts of [ui-check](../ui-check/SKILL.md) that a picture can answer.
+Look at an exported image of each finished part. Check for clipped text, overlaps, swapped fonts, weak contrast and uneven spacing, and fix them before you show the user. Read every new line of text against [voice](../voice/SKILL.md) before you show it. In a long session, open that skill again first, because what you read earlier may have been summarized away. Then run the parts of [ui-check](../ui-check/SKILL.md) that a picture can answer.
 
 ### In OpenPencil
 
