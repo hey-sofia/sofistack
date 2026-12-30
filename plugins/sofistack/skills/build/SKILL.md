@@ -49,7 +49,7 @@ Nothing fits, or the work is large: [figure-it-out](../figure-it-out/SKILL.md).
 ## When to reach for another skill
 
 - The change crosses a module boundary: [architect](../architect/SKILL.md).
-- It touches firmware: [embedded-change](../embedded-change/SKILL.md).
+- It touches firmware: open [embedded-change](../embedded-change/SKILL.md) before you write any, including in a new project. Open [device-test](../device-test/SKILL.md) before the first flash.
 - It starts from a design: [design-to-code](../design-to-code/SKILL.md).
 - It adds or changes an interface that people use: [ui-check](../ui-check/SKILL.md).
 - It adds or changes shared colors, sizes or type: [design-tokens](../design-tokens/SKILL.md).

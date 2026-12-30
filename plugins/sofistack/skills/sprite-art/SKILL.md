@@ -16,6 +16,8 @@ Use the project's own art rules first. Then `~/.claude/sofistack/art-style.md`, 
 
 New work follows all of it. Do not mix in a generic icon set. When a drawing looks busy, remove detail.
 
+If the style allows more than one line weight, use it to show what matters: the subject bold, and the ground, veins, shading and background lines faint. Use the same rule across a set.
+
 ## How to work
 
 1. Look at the current drawings first, and at how the project loads and tints them. A project's own art rules win.
@@ -23,8 +25,10 @@ New work follows all of it. Do not mix in a generic icon set. When a drawing loo
 3. Never edit an original. Work on a copy, beside it, on a page or in a folder marked as drafts. In Figma, save a version first.
 4. For a set of poses, keep the proportions, line weight and ground line the same, so that swapping frames does not make the character jump.
 5. Think about where it will sit. If the game draws it inside a circle, pose it for the circle. If the game spins it, a pose that rests on the ground will look wrong.
-6. Look at it at its real size, on several tints and in light and dark, next to the originals.
-7. Show the user before anything goes into a game.
+6. Do not stretch a drawing to fit a space, because it warps the shape and the line. Redraw it or move it.
+7. Natural things are not perfect. Give rings, leaves and stones a slight bend, and let neighboring lines follow each other. Exact circles and even spacing look like a machine drew them.
+8. Look at it at its real size, on several tints and in light and dark, next to the originals. If people can zoom in, check that curves stay smooth there too.
+9. Show the user before anything goes into a game.
 
 Use OpenPencil unless the art already lives in Figma. See [mockup](../mockup/SKILL.md) for how to work in each.
 
