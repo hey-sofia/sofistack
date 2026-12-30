@@ -1,6 +1,6 @@
 ---
 name: embedded-change
-description: "Plan, write or review firmware for small devices such as the ESP32: RAM, flash, power, timing, tasks and failure handling. Use for C or C++ that runs on a board."
+description: "Plan, write or review changes to small devices: firmware for boards such as the ESP32 (RAM, flash, power, timing, tasks and failure handling), and system changes on embedded Linux such as a reMarkable or a Raspberry Pi (services, systemd units, mounts, boot files, updates). Use for C or C++ that runs on a board, and for any change to how a device starts, including a config file edited over SSH."
 ---
 
 # Embedded change
@@ -12,6 +12,10 @@ Read the project's own guide first. It wins over this skill.
 - **Its own rules:** follow its `AGENTS.md`, `CLAUDE.md` and skills for memory, reviews and handover.
 - **A project with a simulator:** keep the rules in plain C++ with nothing specific to the board, so that the simulator runs the same code. Test there first.
 - **Every project:** find the exact board, chip, RAM, flash and SDK version before you assume any of them.
+
+## If the device runs Linux
+
+For a change to services, mounts, boot files, network or updates, follow "System changes on embedded Linux" in [device-test](../device-test/SKILL.md) before you write to the device. The work there is finding a way back in and checking the start-up order. The rest of this skill is mostly about firmware, but questions 5 and 6 below still apply.
 
 ## Before you write
 
