@@ -28,6 +28,14 @@ One document, one mode. Don't mix modes. Split and link instead.
 - **Reference: facts for lookup.** Only describe. Be dry, complete, and sure. Mirror the structure of the thing described.
 - **Explanation: understanding and why.** One bounded topic. Give context: design decisions, history, constraints, alternatives. Opinion is allowed here and nowhere else.
 
+## READMEs
+
+- Say what the project is in the first two sentences, for someone who has just found it.
+- List the main features first and gather small changes at the end. Order them by what matters to a user, not by when they were built.
+- Put each screenshot with the feature it shows, with a caption. If there are many, fold them away under that feature.
+- In a fork, describe only what the fork adds, and link to the upstream README instead of copying it. Keep any warning that people need before they install.
+- Do not speak for another project or company. Check a claim about one against its own words.
+
 ## Write sentences to the reader (Google developer style)
 
 - Talk to the reader as "you", in the present tense.

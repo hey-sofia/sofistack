@@ -1,6 +1,6 @@
 {
   "name": "sofistack",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Skills for Claude Code: coding, design and embedded work.",
   "author": { "name": "Sofia" }
 }

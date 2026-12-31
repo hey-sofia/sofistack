@@ -36,6 +36,17 @@ On some boards one pin connects the battery, and it may also power a card or a s
 - Search the libraries for code that sets or releases those pins. Starting a card or a display can undo a hold that you set at startup.
 - Set the level and the hold just before each sleep, not once at startup.
 
+## If it uses the network
+
+A secure connection can need tens of kilobytes at once, on top of what Wi-Fi takes. An estimate made on a computer can be badly wrong.
+
+- Before you build the feature, make the smallest version that connects to the real service on the device. Log the lowest free memory and the largest free block during the connection.
+- If it does not fit, look for a big buffer that can be given up for those seconds, such as a spare screen, and taken back afterwards. Never turn off the certificate check to save memory.
+- Run it several times in a row, and on each network it will use. One good run does not show the lowest point, or a leak.
+- Measure how long the radio stays on, because that is the battery cost.
+- Let the user type keys and passwords into the device themselves. Keep them out of the code, the logs and the commits.
+- If it changes a real account, follow "If it changes a real account" in the [feature](../build/references/playbooks/feature.md) playbook.
+
 ## While you write
 
 - Prefer fixed or reused storage. Allocate once, not in a loop or on every frame. Check every allocation that can fail.

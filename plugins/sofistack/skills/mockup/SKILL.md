@@ -7,7 +7,7 @@ description: "Design a screen, page or component on a canvas before building it,
 
 ## Pick the tool
 
-Use **OpenPencil**. Use **Figma** only when the user names it, gives a Figma link, or the work continues in an existing Figma file. If the chosen tool is not connected, say so and stop. Do not switch without asking.
+Use **OpenPencil**. Use **Figma** only when the user names it, gives a Figma link, or the work continues in an existing Figma file. If the chosen tool is not connected, try the steps for it below. If that fails, say so and stop. Do not switch without asking.
 
 **The project's own code** can be the better canvas when the screen already exists and the question is about color, spacing, line weight or a small layout change. Render the variants with the real drawing code or on the real page, in a scratch copy, and show pictures side by side with how it looks now. Say that you are doing this. If the user asked for a design tool, use that.
 
@@ -31,6 +31,12 @@ Look at an exported image of each finished part. Check for clipped text, overlap
 ### In OpenPencil
 
 - The app must be open with a document. Start with `list_documents`, and name the document you are using.
+- If it does not connect, work through these in order, and do what you can before you ask the user:
+  1. The app is closed: open it.
+  2. It is running with no window: it needs a full quit and reopen. Ask before you quit it, because it may hold unsaved work.
+  3. It has a window, but this session still has no tools: ask the user to type `/mcp` and reconnect it. Only they can.
+  4. Only the Home tab is open: that is not a document. Open the project's file, or use `create_document`.
+- Look for a design file that the project already has before you start a new one. Do not draw in a document that belongs to other work.
 - Call `get_authoring_reference` before you write JSX for `render`.
 - Check fonts with `get_font_status`. A project's own font is often missing. Say what was used in its place.
 - Images come back at up to about 880 KB, so export a part, or lower the scale.

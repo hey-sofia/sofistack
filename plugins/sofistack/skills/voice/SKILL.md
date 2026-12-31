@@ -1,6 +1,6 @@
 ---
 name: voice
-description: "Write interface and project text that sounds like the people behind it, and not like AI. Use whenever you write or change text that people will read: buttons, headings, messages, errors, empty states, website and game text, alt text, READMEs, project descriptions, and placeholder copy in mockups."
+description: "Write interface and project text that sounds like the people behind it, and not like AI. Use whenever you write or change text that people will read: buttons, headings, messages, errors, empty states, website and game text, alt text, captions, READMEs, project descriptions, and placeholder copy in mockups."
 ---
 
 # Voice
@@ -17,7 +17,7 @@ If the user corrects your wording, offer to add the lesson to their voice file, 
 
 ## Write it
 
-1. Work out what the reader needs to know or do at that moment.
+1. Work out who is reading, and what they need to know or do at that moment. For a README, a caption or a public page, that is someone who has never seen the project and knows nothing about this conversation.
 2. Write that in the words you would use out loud to a friend. Cut it to the shortest version that is still friendly and still helps.
 3. Check that you cut words and not help. Keep the detail that a person would want: the time they beat, that they can still play, why you need the permission, another way to get the file.
 4. Stop. Most text is finished here, and plain is a good result.
@@ -27,6 +27,7 @@ Buttons and labels say what happens: "Home", "Try again", "Add a friend". Errors
 
 ## What makes it sound like AI
 
+- **Leftovers from the conversation:** what changed since the last draft, how a picture was made, or a name that only you and the user have used. A caption says what the picture shows: "The moon fills while you hold Power."
 - **A little story to cover a plain fact.** A 404 page with a photo of two dogs once said that they "had a good sniff around, but there's nothing here." The dogs did not look for the page. The photo is already the fun part, so the text can be plain.
 - **Explaining the picture or the joke.** If the photo shows a dog looking away, do not say so.
 - **Mascots with feelings about the software**, such as a dog who is sorry about the error.
@@ -48,6 +49,6 @@ Do not make up facts, opinions, memories or feelings for the user, or for the pe
 
 ## Showing it
 
-Point out any wording you wrote, so that it gets checked along with the design. If a line matters, such as a heading or a name, offer two or three real alternatives, with the plainest one first.
+In a long session, open this skill again before each new piece of text. Point out any wording you wrote, so that it gets checked along with the design. If a line matters, such as a heading or a name, offer two or three real alternatives, with the plainest one first.
 
 For sentence-level habits in longer text, also use [unslop](../unslop/SKILL.md). For documentation, use [technical-writing](../technical-writing/SKILL.md) for structure.
