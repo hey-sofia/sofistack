@@ -57,6 +57,7 @@ These files are optional, and stay on your computer:
 
 - `~/.claude/sofistack/voice.md`: a few lines you wrote, and what you like and dislike. `voice` follows it in your own projects.
 - `~/.claude/sofistack/art-style.md`: how your drawings look. `sprite-art` follows it.
+- `~/.claude/sofistack/last-review.md`: the date of your last review across sessions. `reflect` keeps it.
 
 ## Install
 
@@ -74,6 +75,7 @@ Claude then runs a saved copy. Leave auto-update off for this marketplace, so th
 3. Try it without installing: `claude --plugin-dir plugins/sofistack`.
 4. Raise `version` in `plugins/sofistack/.claude-plugin/plugin.json`. The installed copy ignores changes until you do.
 5. Read the diff, merge it, then update the plugin in `/plugin`.
+6. Restart any Claude Code sessions that are open. Until then they keep using the old skills, even for days.
 
 Which model does which job is set in one place: `plugins/sofistack/skills/build/references/subagents.md`.
 

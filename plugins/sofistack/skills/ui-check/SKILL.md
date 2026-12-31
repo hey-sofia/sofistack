@@ -1,11 +1,13 @@
 ---
 name: ui-check
-description: "Test a screen, page or mockup for usability and accessibility: can people finish the task, read it, reach it by keyboard, and recover from mistakes. Use for UX reviews, accessibility checks, contrast, and before a new interface ships."
+description: "Rules and tests for controls that people can use. Open it before you add, move or change a button, menu, toolbar, gesture, shortcut or navigation, in an app, a game or on a device, and again when it is built. Also for UX reviews, accessibility and contrast: can people finish the task, read it, reach it by keyboard, and recover from mistakes."
 ---
 
 # UI check
 
-Report problems. Do not fix them unless the user asked for that too. To find out whether something moved, use [visual check](../build/references/playbooks/visual-check.md) instead.
+Before you build a control, read section 3 and plan for it. Afterwards, run the check.
+
+Report problems. Do not fix them unless the user asked for that too, or the change being checked is your own. To find out whether something moved, use [visual check](../build/references/playbooks/visual-check.md) instead.
 
 You are not a user. These checks find known kinds of problem. They do not show that people understand or like it.
 
@@ -25,7 +27,17 @@ Go through each task one step at a time as someone who has never seen it. At eac
 
 Then try it badly: wrong input, the back button, a double press, a slow or lost connection, nothing to show, far too much to show.
 
-## 3. Look for the usual problems (M)
+## 3. Try every control that changed
+
+- **One press does one thing.** If one screen closes on the press and the next one acts on the release, a single press counts twice. Pick one of the two and use it everywhere.
+- **A hold does not set off the tap first.** If a button has both, wait for the release before the tap acts. Show at once that the press was noticed.
+- **Back goes up one level,** to the screen the person came from, with the item they opened still selected. Check each way out: back, cancel, finished and failed.
+- **Nothing else moves.** Using a control should not shift, resize or animate the parts it does not change.
+- **One way to do each thing.** Two buttons or modes that end in the same place should usually be one. An option that comes and goes should have a reason that people can see.
+
+Count the controls on the smallest screen at each stage of the task, not only at the start. If the number jumps, split the stages or put the extras behind one button.
+
+## 4. Look for the usual problems (M)
 
 - It does not show what is happening, or how far along it is.
 - It ignores input without saying so. If something is unavailable, paused, asleep or missing, show that and say why, and what would change it.
@@ -38,7 +50,7 @@ Then try it badly: wrong input, the back button, a double press, a slow or lost 
 - An error does not say what went wrong and how to fix it.
 - Everything asks for attention, so nothing stands out.
 
-## 4. Measure
+## 5. Measure
 
 These come from WCAG 2.2, levels A and AA. Measure them. Do not judge them by eye.
 
@@ -62,9 +74,9 @@ Also check that the project respects reduced motion. Check contrast in light and
 
 WCAG has more than this. Passing the table does not make something "WCAG compliant", so do not say that it does.
 
-E-ink and game screens need their own judgment. See [eink-display](../eink-display/SKILL.md) for panels. In a game, check the menus and text in full, and for play check that it can be paused, read, and controlled in the ways it promises.
+E-ink and game screens need their own judgment, but section 3 applies to both. See [eink-display](../eink-display/SKILL.md) for panels. In a game, check the menus and text in full, and for play check that it can be paused, read, and controlled in the ways it promises.
 
-## 5. Suggest a test with people
+## 6. Suggest a test with people
 
 When the open question is whether people will get it, say so, and write a test the user can run in ten minutes with three to five people:
 

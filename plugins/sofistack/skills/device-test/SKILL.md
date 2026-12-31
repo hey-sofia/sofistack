@@ -18,7 +18,7 @@ If the project has its own flashing skill or script, use that, and do not call t
 - If the device can fall back to an older build, let the new one finish its first start before you open the port. A restart at that moment can look like a failed update.
 - A sleeping device may vanish from USB. Ask the user to wake it before you suspect the cable. A yes to flash that build still stands.
 - Keep the last good build, so that you can put it back.
-- If two sessions share one device, agree which one uses the port and which one gives the user steps. The user should only ever have one list.
+- If two sessions share one device, agree which one uses the port and which one gives the user steps. The user should only ever have one list. When you hand the device over, say what you installed and where, whether it is awake, and which buttons now do something real, such as ticking off a task in an account.
 
 ## System changes on embedded Linux
 
