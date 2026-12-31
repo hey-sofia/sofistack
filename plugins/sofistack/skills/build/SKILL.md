@@ -55,6 +55,7 @@ Nothing fits, or the work is large: [figure-it-out](../figure-it-out/SKILL.md).
 - It adds or changes a button, a menu, navigation or any other interface that people use, on a screen or a device: [ui-check](../ui-check/SKILL.md).
 - It adds or changes shared colors, sizes or type: [design-tokens](../design-tokens/SKILL.md).
 - A small diff could break something far away: [blast-radius](../blast-radius/SKILL.md).
+- You are about to run a build, a full test run or anything else that keeps the computer busy for more than a minute: [heavy-jobs](../heavy-jobs/SKILL.md).
 - You are about to report a speed, size or battery number: [benchmark-checklist](../benchmark-checklist/SKILL.md).
 - You are writing words that people will see, such as a button, an error, a caption or a page: [voice](../voice/SKILL.md).
 - The work is finished and ready for a pull request: [hands-off-prs](../hands-off-prs/SKILL.md).
@@ -70,14 +71,6 @@ Offer [design-directions](../design-directions/SKILL.md), [arena](../arena/SKILL
 - Fix the cause, not the place where it showed up.
 - Check the real thing. "It compiles" is not a check.
 - Remove what is dead before you add.
-
-## A shared computer
-
-Other sessions may be building or testing on the same machine.
-
-- If tests time out or fail in new places, check the load first with `uptime`. If the machine is busy, run the failures again alone before you look for a bug. Until they pass, say that they have not.
-- Never run two builds or checkers in the same folder at once, because they overwrite each other's files. Run them in turn, or in separate worktrees.
-- Do not stop another session's work. Ask the user, or ask that session.
 
 ## Subagents
 
