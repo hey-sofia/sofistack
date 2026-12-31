@@ -37,6 +37,7 @@ The safety check fails if a skill file has no row.
 | `embedded-change/SKILL.md` | new | written for this repo |
 | `figure-it-out/SKILL.md` | `skills/figure-it-out/SKILL.md` | rewritten |
 | `hands-off-prs/SKILL.md` | new | written for this repo |
+| `heavy-jobs/SKILL.md` | new | written for this repo |
 | `how/SKILL.md` | `skills/how/SKILL.md` | rewritten |
 | `interrogate/SKILL.md` | `skills/interrogate/SKILL.md` | rewritten |
 | `ketchup/SKILL.md` | `skills/ketchup/SKILL.md` | light edits |
