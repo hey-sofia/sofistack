@@ -12,7 +12,7 @@ The project's own rules come first. If the user says to go ahead now, go ahead.
 ## Before you start
 
 1. Read the notes in that folder. No folder or no notes means that nobody has said anything, so also run `uptime`.
-2. For each note, check that the job is still going: `ps -p <process> -o lstart=,command=`. The start time and command must match the note, because process numbers are used again. If they do not match, the job has ended. Ignore the note, and say so. Delete it only if you wrote it or the user agrees.
+2. For each note, check that the job is still going: `ps -p <process> -o lstart=,command=`. The start time must match, because process numbers are used again. The command in the note may be shortened, so look for it inside the full one. If the process is gone, or the start time is different, the job has ended. If you are not sure, treat it as still running. Ignore the note, and say so. Delete it only if you wrote it or the user agrees.
 3. Then choose:
 
 | What you find | What to do |
