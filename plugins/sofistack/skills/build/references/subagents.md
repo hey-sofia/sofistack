@@ -4,13 +4,22 @@ The one place that sets which model does which job. Pass `model` and `effort` on
 
 | Job | Model | Effort |
 | --- | --- | --- |
-| Features, refactors, bug fixes, performance, judgment, prose | opus | medium |
+| Features, refactors, bug fixes, performance, prose | opus | medium |
 | Many small or mechanical jobs, and checking results | opus | low |
-| Arena candidates and interrogate reviewers | one each: fable low, opus low, inherit | |
-| Design directions | opus | medium |
-| Arena judge | opus | low |
+| Second opinion: a bug that survived two fixes, a design that is hard to undo, or a change you could not prove safe | fable | medium |
+| Arena candidates and interrogate reviewers | one each: fable medium, opus low, inherit | |
+| Design directions | fable | medium |
+| Arena judge | fable | medium |
 
 If a model is not available, use the nearest one that is, and say so.
+
+Fable uses up a plan's limits faster than Opus, so keep it for the jobs above. If its limit is reached, use Opus instead. Do not carry on with Fable on paid credits without a yes from the user.
+
+## Second opinion
+
+One read-only agent, for a hard call that you would otherwise make alone. Skip it if this conversation already runs on Fable, or if a quick test would settle the question.
+
+Give it the problem, the evidence and the files. Leave your own answer out of the brief, so that it reaches its own. Where you differ, settle it with evidence, not by which model said it. Tell the user what it changed.
 
 ## Which agent type
 

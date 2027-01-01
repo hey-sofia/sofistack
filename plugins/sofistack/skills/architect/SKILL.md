@@ -11,6 +11,7 @@ Pick the one where each piece of state has one owner, each task has one way to d
 
 - On a device, count the cost of each shape in RAM, flash and wake-ups. See [embedded-change](../embedded-change/SKILL.md).
 - In a fork, prefer the shape that touches fewer upstream files.
-- If the two shapes are close, or the choice is hard to undo, offer to run an [arena](../arena/SKILL.md).
+- If the choice is hard to undo, get a [second opinion](../build/references/subagents.md#second-opinion) before you settle on a shape.
+- If the two shapes are still close, offer to run an [arena](../arena/SKILL.md).
 
 Show the sketch you chose, the one you rejected and why, and the first step to build. If the user asked for a plan, stop there.

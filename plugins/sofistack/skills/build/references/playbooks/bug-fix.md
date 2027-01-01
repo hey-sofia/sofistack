@@ -11,6 +11,6 @@ Every line you ship traces back to evidence. A change that "might help" is a gue
 7. Run the original reproduction again.
 8. Follow [pull request](pull-request.md).
 
-If two fixes fail in the same way, stop. Write down what both assumed, and test that.
+If two fixes fail in the same way, stop. Write down what both assumed, and test that. If that does not find the cause, get a [second opinion](../subagents.md#second-opinion).
 
 **Reply:** what was wrong, why, the fix, and the check before and after.
