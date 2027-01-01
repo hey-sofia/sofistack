@@ -16,7 +16,7 @@ Give each lesson one home:
 
 - a fact about one project: that project's `CLAUDE.md`, `AGENTS.md` or skill
 - a method that helps across projects: a skill. If the user maintains this plugin, that is its own repo, which anyone can read. If not, it is `~/.claude/skills`
-- how the user writes or draws: `~/.claude/sofistack/voice.md` or `art-style.md`
+- how the user writes, draws or likes interfaces to look: `~/.claude/sofistack/voice.md`, `art-style.md` or `ui-style.md`
 - something useful but private: say so, and ask where it should go
 - a personal preference: `~/.claude/rules`
 - something a test, type or script could enforce: do that instead of writing it down

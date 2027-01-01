@@ -53,6 +53,8 @@ Nothing fits, or the work is large: [figure-it-out](../figure-it-out/SKILL.md).
 - It changes how a device starts, such as a service, a mount or a boot file, even over SSH: open [device-test](../device-test/SKILL.md) before you touch the device.
 - It starts from a design: [design-to-code](../design-to-code/SKILL.md).
 - It adds or changes a button, a menu, navigation or any other interface that people use, on a screen or a device: [ui-check](../ui-check/SKILL.md).
+- It connects a knob, pad, gamepad, deck or light: [live-controls](../live-controls/SKILL.md).
+- Another session is working in the same project: [shared-repo](../shared-repo/SKILL.md).
 - It adds or changes shared colors, sizes or type: [design-tokens](../design-tokens/SKILL.md).
 - A small diff could break something far away: [blast-radius](../blast-radius/SKILL.md).
 - You are about to run a build, a full test run or anything else that keeps the computer busy for more than a minute: [heavy-jobs](../heavy-jobs/SKILL.md).

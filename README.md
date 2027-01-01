@@ -14,6 +14,8 @@ This compares sofistack with pstack 0.15.48, the version it was adapted from.
 
 - **Design**: `mockup` draws screens in OpenPencil, or in Figma when asked. `design-directions` has several agents design the same thing from different starting points. `ui-check` tests usability and accessibility. `design-tokens` sets up shared colors and sizes, and keeps design and code in line. `design-to-code` builds a design by hand to fit the project. `sprite-art` matches new drawings to the ones a project already has.
 - **Embedded**: `embedded-change` covers memory, flash and power. `device-test` covers flashing and testing on a real device, and system changes on embedded Linux. `eink-display` covers refreshes and ghosting.
+- **Live controls**: `live-controls` covers MIDI keyboards, decks, gamepads and lights, from recording what they send to showing it on the screen.
+- **Sharing a project**: `shared-repo` helps sessions work in one repo without overwriting or interrupting each other.
 - **Sharing a computer**: `heavy-jobs` lets sessions leave each other notes about builds, tests and training, so that they don't slow each other down.
 - **Voice**: `voice` helps buttons, messages and pages sound like the people behind the project. pstack's writing skills cover documents, not the words on a screen.
 
@@ -21,7 +23,7 @@ This compares sofistack with pstack 0.15.48, the version it was adapted from.
 
 - **Made for Claude Code**: pstack is written for Cursor, with a guide that translates it for Claude Code. sofistack has no translation step.
 - **Asks first**: pstack lets most outside actions go ahead without asking. sofistack asks before it publishes, flashes a device, deletes or installs anything. Pull requests and merges depend on the work, as described below.
-- **Loads by itself**: Claude can pick up 20 of the 35 skills when they fit. Most of pstack's have to be typed.
+- **Loads by itself**: Claude can pick up 22 of the 37 skills when they fit. Most of pstack's have to be typed.
 - **One main workflow**: `build` replaces `poteto-mode`, with nine shorter playbooks. The 24 principle skills are now one file.
 - **Model choices in the repo**: one table sets which model does which job, instead of a setup command and a rules file.
 - **Updates by hand**: nothing is fetched from pstack, so its fixes and new skills don't arrive here unless someone reads them and copies them in.
@@ -38,7 +40,7 @@ If you want any of those, or something that is kept up to date for you, use psta
 
 ## Skills
 
-**Claude uses these when they fit:** `architect`, `how`, `why`, `tdd`, `blast-radius`, `benchmark-checklist`, `technical-writing`, `typescript-best-practices`, `recall`, `voice`, `mockup`, `design-to-code`, `design-tokens`, `ui-check`, `hands-off-prs`, `sprite-art`, `embedded-change`, `device-test`, `eink-display`, `heavy-jobs`.
+**Claude uses these when they fit:** `architect`, `how`, `why`, `tdd`, `blast-radius`, `benchmark-checklist`, `technical-writing`, `typescript-best-practices`, `recall`, `voice`, `mockup`, `design-to-code`, `design-tokens`, `ui-check`, `hands-off-prs`, `sprite-art`, `embedded-change`, `device-test`, `eink-display`, `live-controls`, `heavy-jobs`, `shared-repo`.
 
 **These run only when you type them:** `build`, `figure-it-out`, `design-directions`, `arena`, `swarm`, `interrogate`, `no-comments`, `unslop`, `teach`, `reframe`, `ketchup`, `reflect`, `correct`, `create-verification-skill`, `maintain-verification-skill`.
 
@@ -58,6 +60,7 @@ These files are optional, and stay on your computer:
 
 - `~/.claude/sofistack/voice.md`: a few lines you wrote, and what you like and dislike. `voice` follows it in your own projects.
 - `~/.claude/sofistack/art-style.md`: how your drawings look. `sprite-art` follows it.
+- `~/.claude/sofistack/ui-style.md`: how you like interfaces to look and behave. `mockup` and `ui-check` follow it in your own projects.
 - `~/.claude/sofistack/last-review.md`: the date of your last review across sessions. `reflect` keeps it.
 
 ## If you run several sessions at once
@@ -65,6 +68,8 @@ These files are optional, and stay on your computer:
 `heavy-jobs` keeps notes in `~/.claude/sofistack/running/`. To make every session check them, even when it doesn't open the skill, save this as `~/.claude/rules/heavy-jobs.md`:
 
 > Before a build, a full test run, training or any other job that will keep the computer busy for more than a minute, check `~/.claude/sofistack/running/` for notes from other sessions. Follow sofistack's `heavy-jobs` skill if there is a note, or if your own job is long.
+
+If they often work in the same project, `shared-repo` has a rule like this too.
 
 It is still advice. A session can miss it, and nothing here blocks a command.
 
