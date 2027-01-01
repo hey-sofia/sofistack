@@ -1,6 +1,6 @@
 ---
 name: device-test
-description: "Change a real device without losing it, and find out whether it works. Use before flashing firmware, and before changing services, systemd units, mounts, boot files, network or updates on an embedded Linux device such as a reMarkable, Kobo or Raspberry Pi, including over SSH. Also use to test on hardware, or when a device freezes, restarts or stops responding."
+description: "Change a real device without losing it, and find out whether it works. Use before flashing firmware, and before changing services, systemd units, mounts, boot files, network or updates on an embedded Linux device such as a reMarkable or Raspberry Pi, including over SSH. Also before writing settings to a USB or MIDI device, to test on hardware, or when a device freezes or stops responding."
 ---
 
 # Device test
@@ -19,6 +19,18 @@ If the project has its own flashing skill or script, use that, and do not call t
 - A sleeping device may vanish from USB. Ask the user to wake it before you suspect the cable. A yes to flash that build still stands.
 - Keep the last good build, so that you can put it back.
 - If two sessions share one device, agree which one uses the port and which one gives the user steps. The user should only ever have one list. When you hand the device over, say what you installed and where, whether it is awake, and which buttons now do something real, such as ticking off a task in an account.
+
+## Settings on USB and MIDI devices
+
+Keyboards, decks, lights and audio gear often store the user's own setups. Writing to them is a change to the device, even when nothing is flashed.
+
+- Read and save everything on it first, and check that the copy can be read back.
+- Write to temporary memory where there is some. Name the slots that hold the user's setups, and make the code unable to write to them.
+- Try one harmless change first, such as one label. Ask the user what changed on the device, including things you did not mean to touch.
+- Check what each write resets, such as knob positions or an octave.
+- Formats that the maker has not published are guesses until the real device answers. Read a reply before you trust a layout.
+
+For how the controls should behave, see [live-controls](../live-controls/SKILL.md).
 
 ## System changes on embedded Linux
 

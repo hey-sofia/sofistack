@@ -41,12 +41,14 @@ The safety check fails if a skill file has no row.
 | `how/SKILL.md` | `skills/how/SKILL.md` | rewritten |
 | `interrogate/SKILL.md` | `skills/interrogate/SKILL.md` | rewritten |
 | `ketchup/SKILL.md` | `skills/ketchup/SKILL.md` | light edits |
+| `live-controls/SKILL.md` | new | written for this repo |
 | `maintain-verification-skill/SKILL.md` | `skills/maintain-verification-skill/SKILL.md` | light edits |
 | `mockup/SKILL.md` | new | written for this repo |
 | `no-comments/SKILL.md` | `skills/no-comments/SKILL.md`, `agents/comment-sicko.md` | rewritten as one skill |
 | `recall/SKILL.md` | `skills/recall/SKILL.md` | rewritten |
 | `reflect/SKILL.md` | `skills/reflect/SKILL.md` | rewritten |
 | `reframe/SKILL.md` | `skills/reframe/SKILL.md` | unchanged |
+| `shared-repo/SKILL.md` | new | written for this repo |
 | `sprite-art/SKILL.md` | new | written for this repo |
 | `swarm/SKILL.md` | `skills/swarm/SKILL.md` | rewritten |
 | `tdd/SKILL.md` | `skills/tdd/SKILL.md` | unchanged, except that Claude may load it by itself |

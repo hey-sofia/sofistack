@@ -13,7 +13,7 @@ Use **OpenPencil**. Use **Figma** only when the user names it, gives a Figma lin
 
 ## Before you draw
 
-1. Read the project: its [design tokens](../design-tokens/SKILL.md), colors, type, spacing, components, real copy and real images. Note light and dark mode and the sizes people use.
+1. Read the project: its [design tokens](../design-tokens/SKILL.md), colors, type, spacing, components, real copy and real images. Note light and dark mode and the sizes people use. If the user keeps a `~/.claude/sofistack/ui-style.md` and the project is their own, follow it where the project has no rule.
 2. Say in a sentence what the design is for and what should stand out.
 3. Look at what is already in the document. Add to it. Never overwrite or tidy up the user's own work.
 

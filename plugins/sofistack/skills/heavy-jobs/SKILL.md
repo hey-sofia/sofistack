@@ -7,6 +7,8 @@ description: "Share one computer between sessions. Before a build, a full test r
 
 Other sessions may be working on this computer. A build can slow down a training run or spoil a measurement, and a busy machine can make good tests fail. Notes in `~/.claude/sofistack/running/` tell each session what the others are doing.
 
+If they are in the same project as you, read [shared-repo](../shared-repo/SKILL.md) too.
+
 The project's own rules come first. If the user says to go ahead now, go ahead.
 
 ## Before you start
